@@ -3,45 +3,60 @@
 
 ### Landing Page com HTML, CSS e JavaScript
 
-O **Dev Burger** é uma landing page desenvolvida para apresentar produtos, promoções e descontos de uma hamburgueria, utilizando uma interface moderna, interativa e responsiva.
+Landing Page desenvolvida para apresentar produtos, promoções e descontos de uma hamburgueria, utilizando uma interface interativa e responsiva.
 
-## 🎯 Problema e Solução
+---
 
-**Problema:** estabelecimentos comerciais precisam apresentar seus produtos e promoções de forma atrativa para seus clientes.
-
-**Solução:** uma página web que organiza as opções de hambúrgueres, destaca ofertas e facilita a visualização dos produtos.
-
-## 📸 Preview
+## 📸 Preview da aplicação
 
 ![Dev Burger](https://github.com/msm1996/Projeto-Burger/blob/main/Captura%20de%20tela%202025-08-29%20225432.png?raw=true)
 
+---
+
+## 🎯 Objetivo do projeto
+
+Apresentar produtos e ofertas de uma hamburgueria por meio de uma interface comercial moderna e intuitiva.
+
+---
+
 ## 🚀 Funcionalidades
 
-- Exibição de hambúrgueres
-- Apresentação de promoções e descontos
-- Chamadas de ação para os produtos
-- Interações com JavaScript
-- Navegação simples e intuitiva
-- Interface responsiva
+- Exibição de hambúrgueres.
+- Apresentação de promoções e descontos.
+- Chamadas de ação para os produtos.
+- Interatividade com JavaScript.
+- Interface responsiva.
 
-## 🛠️ Tecnologias
+---
 
-**Front-End**
-- HTML5
-- CSS3
-- JavaScript
-- DOM
+## 💻 Tecnologias utilizadas
 
-## 💡 Desafio Técnico
+### Front-End
 
-O principal desafio foi desenvolver uma interface comercial organizada, trabalhar a apresentação visual dos produtos e implementar interações com JavaScript, mantendo a responsividade da página.
+[![HTML5](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
 
-## 💻 Código-Fonte
+---
 
-🔗 **[Repositório GitHub](https://github.com/msm1996/Projeto-Burger)**
+## 💡 Desafio técnico
 
-## 👨‍💻 Autor
+Organizar a apresentação dos produtos e implementar interações com JavaScript e manipulação do DOM, mantendo a responsividade da interface.
+
+---
+
+## 💻 Código-fonte
+
+[![Código-fonte](https://img.shields.io/badge/Código--fonte-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msm1996/Projeto-Burger)
+
+---
+
+## 👨‍💻 Desenvolvedor
 
 **Myke Santana Martins**
 
-[GitHub](https://github.com/MykeMartins96) | [LinkedIn](https://www.linkedin.com/in/myke-santana-martins/)
+Desenvolvedor Full Stack | React.js | Node.js | JavaScript
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/myke-santana-martins/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/MykeMartins96)
+
